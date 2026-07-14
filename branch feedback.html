@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branch Feedback</title>
+</head>
+
+<body>
+    <header>
+        <h1>
+            <center>
+                <font color="#FC5735">Vedha</font>
+                <font color="#35BDFC">Bank</font>
+            </center>
+        </h1>
+        <nav style="font-size: 18px;">
+            <a href="index.html"> Home </a> &nbsp;
+            <a href="loans.html"> Loans </a>&nbsp;
+            <a href="branches.html"> Branches </a>&nbsp;
+            <a href="customer registration.html"> Customer Registration </a>&nbsp;
+            <a href="internet banking login.html"> Internet Banking Login </a>&nbsp;
+            <a href="loan eligibility check.html"> Loan Eligibility Check </a>&nbsp;
+            <a href="emi calculator.html"> EMI Calculator </a>&nbsp;&nbsp;
+            <a href="credit card application.html"> Credit Card Application </a>&nbsp;
+            <a href="customer profile update.html"> Customer Profile Update </a>&nbsp;
+            <a href="#"> Branch Feedback </a>&nbsp;
+        </nav>
+    </header>
+    <br>
+    <hr>
+    <main>
+        <caption>
+            <h2 style="color: #3353A3;" align="center">Branch Feedback</h2>
+        </caption>
+
+        <form action="branch_feedback" method="post" name="feedback_form">
+            <table align="center" border="1" cellpadding="10">
+                <tr>
+                    <td><label for="id1">Name</label></td>
+                    <td><input type="text" id="id1" name="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="id2">Email</label></td>
+                    <td><input type="email" id="id2" name="email"></td>
+                </tr>
+                <tr>
+                    <td><label for="id3">Branch</label></td>
+                    <td><select id="id3" name="branch">
+                            <option value="Select Branch">Select Branch</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Vijayawada">Vijayawada</option>
+                            <option value="Visakhapatnam">Visakhapatnam</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td><label for="id4">Visit Date</label></td>
+                    <td><input type="date" id="id4" name="visit_date"></td>
+                </tr>
+                <tr>
+                    <td> <label for="id5">Rating</label></td>
+                    <td><input type="radio" id="id5" name="rating" value="Excellent">Excellent
+                        <input type="radio" id="id6" name="rating" value="Good">Good
+                        <input type="radio" id="id7" name="rating" value="Average">Average
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="id8">Services Used</label></td>
+                    <td> <input type="checkbox" id="id8" name="services" value="ATM">ATM
+                        <input type="checkbox" id="id9" name="services" value="Loan">Loan
+                        <input type="checkbox" id="id10" name="services" value="Account">Account
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="id11">Suggestions</label></td>
+                    <td><textarea id="id11" name="comments" rows="3" cols="18"></textarea></td>
+                </tr>
+                <tr>
+
+                    <td colspan="2" align="center"><input type="submit" value="Submit">
+                                                   <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+
+        </form>
+
+    </main>
+
+</body>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<hr>
+<footer>
+    <center>
+        <h3>
+            <font color="#2AAD35">copyright@vedha</font>
+        </h3>
+    </center>
+</footer>
+
+</html>

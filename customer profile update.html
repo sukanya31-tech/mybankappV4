@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Profile Update</title>
+</head>
+
+<body>
+    <header>
+        <h1>
+            <center>
+                <font color="#FC5735">Vedha</font>
+                <font color="#35BDFC">Bank</font>
+            </center>
+        </h1>
+        <nav style="font-size: 18px;">
+            <a href="index.html"> Home </a> &nbsp;
+            <a href="loans.html"> Loans </a>&nbsp;
+            <a href="branches.html"> Branches </a>&nbsp;
+            <a href="customer registration.html"> Customer Registration </a>&nbsp;
+            <a href="internet banking login.html"> Internet Banking Login </a>&nbsp;
+            <a href="loan eligibility check.html"> Loan Eligibility Check </a>&nbsp;
+            <a href="emi calculator.html"> EMI Calculator </a>&nbsp;&nbsp;
+            <a href="credit card application.html"> Credit Card Application </a>&nbsp;
+            <a href="#"> Customer Profile Update </a>&nbsp;
+            <a href="branch feedback.html"> Branch Feedback </a>&nbsp;
+        </nav>
+    </header>
+    <br>
+    <hr>
+    <main>
+        <caption>
+            <h2 style="color: #3353A3;" align="center">Customer Profile Update</h2>
+        </caption>
+        <form action="customer_profile_update" method="post" name="profile_update_form">
+            <table align="center" border="1" cellpadding="10">
+                <tr>
+                    <td><label for="id1">Name</label></td>
+                    <td><input type="text" id="id1" name="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="id2">Email</label></td>
+                    <td><input type="email" id="id2" name="email"></td>
+                </tr>
+                <tr>
+                    <td><label for="id3">Mobile</label></td>
+                    <td><input type="tel" id="id3" name="phone"></td>
+                </tr>
+                <tr>
+                    <td><label for="id4">Website</label></td>
+                    <td><input type="url" id="id4" name="company_website"></td>
+                </tr>
+                <tr>
+                    <td><label for="id5">Profile Picture</label></td>
+                    <td><input type="file" id="id5" name="profile_picture"></td>
+                </tr>
+                <tr>
+                    <td><label for="id6">City</label></td>
+                    <td><select id="id6" name="city">
+                            <option value="Select City">Select City</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Vijayawada">Vijayawada</option>
+                            <option value="Visakhapatnam">Visakhapatnam</option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td><label for="id7">DOB</label></td>
+                    <td><input type="date" id="id7" name="dob"></td>
+                </tr>
+                <tr>
+                    <td><label for="id8">Address</label></td>
+                    <td><textarea id="id8" name="address" rows="3" cols="18"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"><input type="submit" value="Submit"></td>
+
+                </tr>
+            </table>
+
+        </form>
+
+    </main>
+
+</body>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<hr>
+<footer>
+    <center>
+        <h3>
+            <font color="#2AAD35">copyright@vedha</font>
+        </h3>
+    </center>
+</footer>
+
+</html>

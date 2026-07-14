@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Eligibility Check</title>
+</head>
+
+<body>
+    <header>
+        <h1>
+            <center>
+                <font color="#FC5735">Vedha</font>
+                <font color="#35BDFC">Bank</font>
+            </center>
+        </h1>
+        <nav style="font-size: 18px;">
+            <a href="index.html"> Home </a> &nbsp;
+            <a href="loans.html"> Loans </a>&nbsp;
+            <a href="branches.html"> Branches </a>&nbsp;
+            <a href="customer registration.html"> Customer Registration </a>&nbsp;
+            <a href="internet banking login.html"> Internet Banking Login </a>&nbsp;
+            <a href="#"> Loan Eligibility Check </a>&nbsp;
+            <a href="emi calculator.html"> EMI Calculator </a>&nbsp;&nbsp;
+            <a href="credit card application.html"> Credit Card Application </a>&nbsp;
+            <a href="customer profile update.html"> Customer Profile Update </a>&nbsp;
+            <a href="branch feedback.html"> Branch Feedback </a>&nbsp;
+        </nav>
+    </header>
+    <br>
+    <hr>
+    <main>
+        <caption>
+            <h2 style="color: #3353A3;" align="center">Loan Eligibility Check</h2>
+        </caption>
+        <form action="loan_eligibility_check" method="post" name="eligibility_form">
+            <table align="center" border="1" cellpadding="10">
+                <tr>
+                    <td><label for="id1">Name</label></td>
+                    <td><input type="text" id="id1" name="name"></td>
+                </tr>
+                <tr>
+                    <td><label for="id2">Annual Income</label></td>
+                    <td><input type="number" id="id2" name="annual_income"></td>
+                </tr>
+                <tr>
+                    <td><label for="id3">Existing EMI</label></td>
+                    <td><input type="number" id="id3" name="existing_emi"></td>
+                </tr>
+                <tr>
+                    <td><label for="id4">Employment</label></td>
+                    <td> <input type="radio" id="id4" name="employment" value="Salaried">Salaried
+                        <input type="radio" id="id5" name="employment" value="Business">Business
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="id6">Loan Type</label></td>
+                    <td><select id="id6" name="loan_type">
+                            <option value="Select Loan Type">Select Loan Type</option>
+                            <option value="Home Loan">Home </option>
+                            <option value="Car Loan">Car </option>
+                            <option value="Personal Loan">Personal </option>
+                        </select></td>
+                </tr>
+                <tr>
+                    <td><label for="id7">Loan Amount</label></td>
+                    <td><input type="number" id="id7" name="loan_amount"></td>
+                </tr>
+                <tr>
+                    <td><label for="id8">Start Date</label></td>
+                    <td><input type="date" id="id8" name="start_date"></td>
+                </tr>
+                <tr>
+                    <td><label for="id9">Purpose</label></td>
+                    <td><textarea id="id9" name="purpose" rows="2" cols="12"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center"> <input type="submit" value="Check Eligibility"></td>
+                </tr>
+            </table>
+
+
+        </form>
+
+    </main>
+
+</body>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<hr>
+<footer>
+    <center>
+        <h3>
+            <font color="#2AAD35">copyright@vedha</font>
+        </h3>
+    </center>
+</footer>
+
+</html>
